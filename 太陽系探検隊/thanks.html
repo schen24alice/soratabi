@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ご購入ありがとうございます｜そらたび</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Hiragino Sans",
+                   "Yu Gothic", "Noto Sans JP", sans-serif;
+      background: url("images/background.png") center top / cover no-repeat fixed;
+      min-height: 100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#0c1320;
+    }
+
+    .card{
+      background: rgba(255,255,255,.96);
+      border-radius: 24px;
+      box-shadow: 0 24px 60px rgba(0,0,0,.35);
+      padding: 40px 32px;
+      max-width: 520px;
+      width: calc(100% - 32px);
+      text-align: center;
+    }
+
+    .logo{
+      margin-bottom: 16px;
+    }
+
+    .logo img{
+      height: 64px;        /* ← logo 大小可自行調 */
+      max-width: 100%;
+    }
+
+    h1{
+      margin: 8px 0 12px;
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    p{
+      margin: 0 0 24px;
+      font-size: 14px;
+      line-height: 1.8;
+      color: rgba(12,19,32,.8);
+    }
+
+    .btn{
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 999px;
+      background: #2b2f7a;     /* ← 你的主色系可改 */
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      transition: background .2s ease, transform .1s ease;
+    }
+
+    .btn:hover{
+      background: #1f235f;
+    }
+
+    .btn:active{
+      transform: translateY(1px);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="images/logo-yoko.png" alt="そらたび">
+    </div>
+
+    <h1>ご購入ありがとうございます</h1>
+
+    <p>
+      ご予約を受け付けました。<br>
+      内容確認後、担当者よりご連絡いたします。
+    </p>
+
+    <!-- 回到主頁 -->
+    <a href="index.html" class="btn">
+      トップページへ戻る
+    </a>
+
+  </div>
+</body>
+</html>
